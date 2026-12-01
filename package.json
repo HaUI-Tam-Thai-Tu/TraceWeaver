@@ -48,7 +48,7 @@
     "@apidevtools/swagger-parser": "13.1.0",
     "ajv": "8.20.0",
     "ajv-formats": "3.0.1",
-    "prettier": "3.9.10"
+    "prettier": "3.10.1"
   },
   "repository": {
     "type": "git",
